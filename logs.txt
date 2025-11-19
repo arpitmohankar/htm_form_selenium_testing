@@ -1,0 +1,71 @@
+$ node test.js
+
+DevTools listening on ws://127.0.0.1:56897/devtools/browser/8c1d3008-4c43-4bb4-b175-35a1d838a383
+� Starting Automation Tests...
+
+� Test Flow A - Negative Scenario (Missing Required Field)
+  Page Title: Registration System - Frugal Testing Assignment
+  Page URL: file:///C:/Users/AM'sTUFFa15/Desktop/frugal/htm_form_selenium_testing/registration.html
+  ✅ Submit button correctly disabled when last name missing
+  � Screenshot saved: error-state.png
+
+[17372:21796:1119/174927.965:ERROR:google_apis\gcm\engine\registration_request.cc:292] Registration response error m
+essage: DEPRECATED_ m
+essage: DEPRECATED_ENDPOINT
+� Test Flow B - Pos  Page Title: Regis
+tration System - Fr
+ugal Testing Assign
+ment
+  Page URL: file://
+/C:/Users/AM'sTUFFa
+15/Desktop/frugal/h
+tm_form_selenium_te
+sting/registration.
+html
+  ✅ Submit button 
+correctly disabled 
+when last name miss
+ing
+  � Screenshot sav 
+ed: error-state.png
+
+[17372:21796:1119/1
+74927.965:ERROR:goo
+gle_apis\gcm\engine
+\registration_reque
+st.cc:292] Registra
+tion response error
+ message: DEPRECATE
+D_ENDPOINT
+� Test Flow B - Po
+sitive Scenario (All Fields Valid
+)
+  ✅ Success message: Registratio
+n Successful! Your profile has be
+en submitted successfully.       
+  � Screenshot saved: success-st 
+ate.png
+
+� Test Flow C - Form Logic Valid 
+ation
+  Testing dynamic dropdowns...   
+Created TensorFlow Lite XNNPACK d
+elegate for CPU.
+    State dropdown enabled after cou
+ntry selection: true
+    City dropdown enabled after stat
+e selection: true
+  Testing password strength meter...
+    Weak password class: strength-ba
+r
+  Testing password mismatch...
+    Password mismatch error: Passwor
+ds do not match
+  Testing disposable email blocking.
+..
+    Disposable email error: Disposab
+le email addresses are not allowed
+  � Screenshot saved: validation-te
+sts.png
+
+✅ All tests completed successfully!
